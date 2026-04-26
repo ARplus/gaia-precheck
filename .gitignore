@@ -1,0 +1,4 @@
+node_modules/
+CONTEXT.md
+*.log
+.DS_Store
